@@ -1,265 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Free IQ test</title>
-<meta name="claude:search" content="A free IQ practice test in many languages. A person picks a language, solves 24 picture, number and rotation puzzles against a 20 minute timer, and sees an approximate score with a breakdown. It also works as a logic or reasoning quiz.">
+<title>Test your IQ for free | Nabih</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Free IQ practice test in 26 languages: 24 picture, number and shape puzzles, no sign-up.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd23f'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='32' text-anchor='middle' fill='%2314213d'%3EIQ%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
-<style>
-/* layout: one centered sheet; puzzle above, answer tiles below */
-:root{--paper:#f2f4fb;--card:#fff;--ink:#14213d;--muted:#57637f;--line:#d5dbec;--accent:#2b46d9;--on-accent:#fff;--mark:#ffd23f;--font:"Rubik",system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0f1526;--card:#182038;--ink:#eef1fb;--muted:#a3adca;--line:#2e3859;--accent:#8c9dff;--on-accent:#0f1526;--mark:#8a6d00;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#0f1526;--card:#182038;--ink:#eef1fb;--muted:#a3adca;--line:#2e3859;--accent:#8c9dff;--on-accent:#0f1526;--mark:#8a6d00;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.6}
-.wrap{max-width:620px;margin:0 auto;padding:16px 16px 40px}
-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
-.logo{font-weight:800;font-size:22px;direction:ltr}
-.logo span{background:var(--mark);padding:0 6px;border-radius:4px}
-select,button{font:inherit;color:inherit}
-select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;max-width:60%}
-button{cursor:pointer;border:2px solid var(--line);background:var(--card);border-radius:12px}
-button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-button:disabled{opacity:.4;cursor:default}
-.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700;padding:12px 28px}
-.plain{padding:12px 22px}
-h1{font-size:clamp(28px,7vw,42px);line-height:1.25;margin:0 0 10px;text-wrap:balance}
-p{margin:0 0 16px}
-.muted{color:var(--muted);font-size:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
-.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--accent)}
-.top{display:flex;justify-content:space-between;margin-bottom:8px;font-variant-numeric:tabular-nums;font-weight:500}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:330px;margin:0 auto;direction:ltr}
-.cell{aspect-ratio:1;border:2px solid var(--line);border-radius:10px;display:grid;place-items:center;font-size:36px;font-weight:800;color:var(--accent)}
-.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;direction:ltr}
-.opt{aspect-ratio:1.25;display:grid;place-items:center;padding:4px;font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
-.opt svg{width:auto;height:100%;max-width:100%}
-.opt[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 3px var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--card))}
-.cell svg{width:100%;height:100%}
-.series{direction:ltr;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
-.series b{min-width:56px;text-align:center;border-bottom:4px solid var(--line);padding:0 6px}
-.target{width:150px;height:150px;margin:0 auto}
-.nav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
-.score{font-size:96px;font-weight:800;line-height:1.1;direction:ltr}
-.center{text-align:center}
-.row{margin:14px 0}
-.row div:first-child{display:flex;justify-content:space-between;gap:10px}
-</style>
+<meta name="description" content="Picture, number and shape puzzles that need no particular language.">
+<meta property="og:title" content="Test your IQ for free | Nabih">
+<meta property="og:description" content="Picture, number and shape puzzles that need no particular language.">
+<meta property="og:url" content="https://mahab0056.github.io/free-iq-test/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://mahab0056.github.io/free-iq-test/">
+<link rel="alternate" hreflang="ar" href="https://mahab0056.github.io/free-iq-test/ar/">
+<link rel="alternate" hreflang="en" href="https://mahab0056.github.io/free-iq-test/en/">
+<link rel="alternate" hreflang="es" href="https://mahab0056.github.io/free-iq-test/es/">
+<link rel="alternate" hreflang="fr" href="https://mahab0056.github.io/free-iq-test/fr/">
+<link rel="alternate" hreflang="de" href="https://mahab0056.github.io/free-iq-test/de/">
+<link rel="alternate" hreflang="pt" href="https://mahab0056.github.io/free-iq-test/pt/">
+<link rel="alternate" hreflang="it" href="https://mahab0056.github.io/free-iq-test/it/">
+<link rel="alternate" hreflang="nl" href="https://mahab0056.github.io/free-iq-test/nl/">
+<link rel="alternate" hreflang="pl" href="https://mahab0056.github.io/free-iq-test/pl/">
+<link rel="alternate" hreflang="ru" href="https://mahab0056.github.io/free-iq-test/ru/">
+<link rel="alternate" hreflang="uk" href="https://mahab0056.github.io/free-iq-test/uk/">
+<link rel="alternate" hreflang="tr" href="https://mahab0056.github.io/free-iq-test/tr/">
+<link rel="alternate" hreflang="fa" href="https://mahab0056.github.io/free-iq-test/fa/">
+<link rel="alternate" hreflang="ur" href="https://mahab0056.github.io/free-iq-test/ur/">
+<link rel="alternate" hreflang="he" href="https://mahab0056.github.io/free-iq-test/he/">
+<link rel="alternate" hreflang="hi" href="https://mahab0056.github.io/free-iq-test/hi/">
+<link rel="alternate" hreflang="bn" href="https://mahab0056.github.io/free-iq-test/bn/">
+<link rel="alternate" hreflang="id" href="https://mahab0056.github.io/free-iq-test/id/">
+<link rel="alternate" hreflang="ms" href="https://mahab0056.github.io/free-iq-test/ms/">
+<link rel="alternate" hreflang="tl" href="https://mahab0056.github.io/free-iq-test/tl/">
+<link rel="alternate" hreflang="vi" href="https://mahab0056.github.io/free-iq-test/vi/">
+<link rel="alternate" hreflang="th" href="https://mahab0056.github.io/free-iq-test/th/">
+<link rel="alternate" hreflang="zh" href="https://mahab0056.github.io/free-iq-test/zh/">
+<link rel="alternate" hreflang="ja" href="https://mahab0056.github.io/free-iq-test/ja/">
+<link rel="alternate" hreflang="ko" href="https://mahab0056.github.io/free-iq-test/ko/">
+<link rel="alternate" hreflang="sw" href="https://mahab0056.github.io/free-iq-test/sw/">
+<link rel="alternate" hreflang="ckb" href="https://mahab0056.github.io/free-iq-test/ckb/">
+<link rel="alternate" hreflang="ro" href="https://mahab0056.github.io/free-iq-test/ro/">
+<link rel="alternate" hreflang="el" href="https://mahab0056.github.io/free-iq-test/el/">
+<link rel="alternate" hreflang="cs" href="https://mahab0056.github.io/free-iq-test/cs/">
+<link rel="alternate" hreflang="sv" href="https://mahab0056.github.io/free-iq-test/sv/">
+<link rel="alternate" hreflang="da" href="https://mahab0056.github.io/free-iq-test/da/">
+<link rel="alternate" hreflang="nb" href="https://mahab0056.github.io/free-iq-test/nb/">
+<link rel="alternate" hreflang="fi" href="https://mahab0056.github.io/free-iq-test/fi/">
+<link rel="alternate" hreflang="hu" href="https://mahab0056.github.io/free-iq-test/hu/">
+<link rel="alternate" hreflang="ta" href="https://mahab0056.github.io/free-iq-test/ta/">
+<link rel="alternate" hreflang="az" href="https://mahab0056.github.io/free-iq-test/az/">
+<link rel="alternate" hreflang="x-default" href="https://mahab0056.github.io/free-iq-test/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' aria-hidden='true'%3E%3Crect width='34' height='34' rx='9' fill='%23151b33'/%3E%3Ccircle cx='9' cy='9' r='3' fill='%23fff'/%3E%3Ccircle cx='17' cy='9' r='3' fill='%23fff'/%3E%3Ccircle cx='25' cy='9' r='3' fill='%23fff'/%3E%3Ccircle cx='9' cy='17' r='3' fill='%23fff'/%3E%3Ccircle cx='17' cy='17' r='3' fill='%23fff'/%3E%3Ccircle cx='25' cy='17' r='3' fill='%23fff'/%3E%3Ccircle cx='9' cy='25' r='3' fill='%23fff'/%3E%3Ccircle cx='17' cy='25' r='3' fill='%23fff'/%3E%3Ccircle cx='25' cy='25' r='4.5' fill='%23ffc933'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=Vazirmatn:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-base="">
 <div class="wrap">
-<header><div class="logo" dir="ltr"><span>IQ</span> test</div><select id="lang" aria-label="Language"></select></header>
-<main id="app"></main>
+<header><a class="logo" href="./" dir="ltr"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#151b33"/><circle cx="9" cy="9" r="3" fill="#fff"/><circle cx="17" cy="9" r="3" fill="#fff"/><circle cx="25" cy="9" r="3" fill="#fff"/><circle cx="9" cy="17" r="3" fill="#fff"/><circle cx="17" cy="17" r="3" fill="#fff"/><circle cx="25" cy="17" r="3" fill="#fff"/><circle cx="9" cy="25" r="3" fill="#fff"/><circle cx="17" cy="25" r="3" fill="#fff"/><circle cx="25" cy="25" r="4.5" fill="#ffc933"/></svg>Nabih</a><select id="lang" aria-label="Language"></select></header>
+<main id="app"><section class="hero"><h1>Test your IQ for free</h1><p>Picture, number and shape puzzles that need no particular language.</p></section></main>
 </div>
-<script>
-/* ---------- translations ----------
- order: name | title | lead | facts | start | q-matrix | q-series | q-rotate | back | next | finish | result | range | correct answers | patterns | numbers | shapes | note | again | privacy */
-const L = {
-ar:"العربية|اختبر ذكاءك مجاناً|ألغاز صور وأرقام وأشكال، لا تحتاج معرفة بأي لغة.|24 سؤالاً · 20 دقيقة · مجاني · بدون تسجيل|ابدأ الاختبار|أي خيار يكمل النمط؟|ما العدد التالي؟|أي خيار هو نفس الشكل بعد تدويره (وليس معكوساً)؟|السابق|التالي|إنهاء|نتيجتك التقديرية|المدى المحتمل|إجابات صحيحة|الأنماط|الأرقام|تدوير الأشكال|هذه نتيجة تقريبية للتسلية والتدريب فقط، وليست اختبار ذكاء معتمداً. القياس الدقيق يكون عند أخصائي نفسي.|أعد الاختبار|إجاباتك تبقى على جهازك ولا تُرسل إلى أي مكان.",
-en:"English|Test your IQ for free|Picture, number and shape puzzles that need no particular language.|24 questions · 20 minutes · free · no sign-up|Start the test|Which option completes the pattern?|Which number comes next?|Which option is the same shape rotated (not mirrored)?|Back|Next|Finish|Your estimated score|Likely range|Correct answers|Patterns|Numbers|Shape rotation|This is a rough estimate for fun and practice, not a certified IQ test. An accurate measurement needs a qualified psychologist.|Take it again|Your answers stay on your device and are not sent anywhere.",
-es:"Español|Mide tu CI gratis|Acertijos con figuras, números y formas, sin depender del idioma.|24 preguntas · 20 minutos · gratis · sin registro|Empezar|¿Qué opción completa el patrón?|¿Qué número sigue?|¿Qué opción es la misma figura girada (no reflejada)?|Atrás|Siguiente|Terminar|Tu puntuación estimada|Rango probable|Respuestas correctas|Patrones|Números|Rotación de figuras|Es una estimación aproximada para divertirse y practicar, no un test de CI certificado. Para una medición precisa acude a un psicólogo.|Repetir|Tus respuestas se quedan en tu dispositivo y no se envían a ningún sitio.",
-fr:"Français|Testez votre QI gratuitement|Des énigmes visuelles, numériques et de formes, sans barrière de langue.|24 questions · 20 minutes · gratuit · sans inscription|Commencer|Quelle option complète la série ?|Quel est le nombre suivant ?|Quelle option est la même forme pivotée (sans effet miroir) ?|Retour|Suivant|Terminer|Votre score estimé|Fourchette probable|Bonnes réponses|Motifs|Nombres|Rotation de formes|Il s’agit d’une estimation pour s’amuser et s’entraîner, pas d’un test de QI certifié. Une mesure précise nécessite un psychologue.|Recommencer|Vos réponses restent sur votre appareil et ne sont envoyées nulle part.",
-de:"Deutsch|Teste deinen IQ kostenlos|Bild-, Zahlen- und Formenrätsel, unabhängig von der Sprache.|24 Fragen · 20 Minuten · kostenlos · ohne Anmeldung|Test starten|Welche Option ergänzt das Muster?|Welche Zahl kommt als Nächstes?|Welche Option ist dieselbe Form, nur gedreht (nicht gespiegelt)?|Zurück|Weiter|Beenden|Dein geschätzter Wert|Wahrscheinlicher Bereich|Richtige Antworten|Muster|Zahlen|Formen drehen|Dies ist eine grobe Schätzung zum Spaß und Üben, kein anerkannter IQ-Test. Eine genaue Messung macht eine psychologische Fachkraft.|Noch einmal|Deine Antworten bleiben auf deinem Gerät und werden nirgendwohin gesendet.",
-pt:"Português|Teste seu QI de graça|Enigmas com figuras, números e formas, sem depender do idioma.|24 perguntas · 20 minutos · grátis · sem cadastro|Começar|Qual opção completa o padrão?|Qual é o próximo número?|Qual opção é a mesma forma girada (não espelhada)?|Voltar|Próxima|Concluir|Sua pontuação estimada|Faixa provável|Respostas certas|Padrões|Números|Rotação de formas|Esta é uma estimativa para diversão e treino, não um teste de QI certificado. Uma medição precisa exige um psicólogo.|Refazer|Suas respostas ficam no seu aparelho e não são enviadas a lugar nenhum.",
-it:"Italiano|Misura il tuo QI gratis|Rompicapi con figure, numeri e forme, senza bisogno di una lingua particolare.|24 domande · 20 minuti · gratis · senza registrazione|Inizia|Quale opzione completa lo schema?|Qual è il numero successivo?|Quale opzione è la stessa forma ruotata (non specchiata)?|Indietro|Avanti|Fine|Il tuo punteggio stimato|Intervallo probabile|Risposte corrette|Schemi|Numeri|Rotazione di forme|È una stima approssimativa per divertimento ed esercizio, non un test del QI certificato. Per una misura precisa serve uno psicologo.|Ripeti|Le tue risposte restano sul tuo dispositivo e non vengono inviate.",
-nl:"Nederlands|Test gratis je IQ|Puzzels met figuren, getallen en vormen, los van taal.|24 vragen · 20 minuten · gratis · zonder account|Start de test|Welke optie maakt het patroon af?|Welk getal volgt?|Welke optie is dezelfde vorm gedraaid (niet gespiegeld)?|Terug|Volgende|Afronden|Je geschatte score|Waarschijnlijk bereik|Goede antwoorden|Patronen|Getallen|Vormen draaien|Dit is een ruwe schatting voor plezier en oefening, geen erkende IQ-test. Voor een nauwkeurige meting ga je naar een psycholoog.|Opnieuw|Je antwoorden blijven op je apparaat en worden nergens heen gestuurd.",
-pl:"Polski|Sprawdź swoje IQ za darmo|Zagadki z figurami, liczbami i kształtami, niezależne od języka.|24 pytania · 20 minut · za darmo · bez rejestracji|Rozpocznij|Która opcja uzupełnia wzór?|Jaka liczba jest następna?|Która opcja to ten sam kształt obrócony (nie odbity)?|Wstecz|Dalej|Zakończ|Twój szacowany wynik|Prawdopodobny zakres|Poprawne odpowiedzi|Wzory|Liczby|Obracanie kształtów|To przybliżony wynik dla zabawy i ćwiczeń, a nie certyfikowany test IQ. Dokładny pomiar wykonuje psycholog.|Jeszcze raz|Odpowiedzi zostają na twoim urządzeniu i nigdzie nie są wysyłane.",
-ru:"Русский|Проверьте свой IQ бесплатно|Задачи с фигурами, числами и формами, не зависящие от языка.|24 вопроса · 20 минут · бесплатно · без регистрации|Начать тест|Какой вариант дополняет узор?|Какое число следующее?|Какой вариант — та же фигура, только повёрнутая (не зеркальная)?|Назад|Далее|Завершить|Ваш примерный результат|Вероятный диапазон|Правильные ответы|Узоры|Числа|Вращение фигур|Это приблизительная оценка для развлечения и тренировки, а не сертифицированный тест IQ. Точное измерение проводит психолог.|Пройти снова|Ответы остаются на вашем устройстве и никуда не отправляются.",
-uk:"Українська|Перевірте свій IQ безкоштовно|Задачі з фігурами, числами та формами, що не залежать від мови.|24 запитання · 20 хвилин · безкоштовно · без реєстрації|Почати тест|Який варіант доповнює візерунок?|Яке число наступне?|Який варіант — та сама фігура, лише повернута (не дзеркальна)?|Назад|Далі|Завершити|Ваш орієнтовний результат|Імовірний діапазон|Правильні відповіді|Візерунки|Числа|Обертання фігур|Це приблизна оцінка для розваги й тренування, а не сертифікований тест IQ. Точне вимірювання проводить психолог.|Пройти ще раз|Відповіді залишаються на вашому пристрої й нікуди не надсилаються.",
-tr:"Türkçe|IQ’nu ücretsiz test et|Dilden bağımsız resim, sayı ve şekil bulmacaları.|24 soru · 20 dakika · ücretsiz · üyeliksiz|Teste başla|Hangi seçenek örüntüyü tamamlar?|Sıradaki sayı hangisi?|Hangi seçenek aynı şeklin döndürülmüş hâli (ayna görüntüsü değil)?|Geri|İleri|Bitir|Tahmini puanın|Olası aralık|Doğru cevaplar|Örüntüler|Sayılar|Şekil döndürme|Bu, eğlence ve alıştırma amaçlı kaba bir tahmindir; onaylı bir IQ testi değildir. Kesin ölçüm için bir psikoloğa başvurun.|Tekrar çöz|Cevapların cihazında kalır, hiçbir yere gönderilmez.",
-fa:"فارسی|هوش خود را رایگان بسنجید|معماهای تصویر، عدد و شکل که به زبان خاصی نیاز ندارند.|۲۴ پرسش · ۲۰ دقیقه · رایگان · بدون ثبت‌نام|شروع آزمون|کدام گزینه الگو را کامل می‌کند؟|عدد بعدی چیست؟|کدام گزینه همان شکلِ چرخیده است (نه آینه‌ای)؟|قبلی|بعدی|پایان|نمرهٔ تخمینی شما|بازهٔ احتمالی|پاسخ‌های درست|الگوها|اعداد|چرخش شکل‌ها|این فقط برآوردی تقریبی برای سرگرمی و تمرین است، نه آزمون هوش معتبر. سنجش دقیق را روان‌شناس انجام می‌دهد.|دوباره|پاسخ‌ها روی دستگاه شما می‌مانند و جایی فرستاده نمی‌شوند.",
-ur:"اردو|اپنا آئی کیو مفت جانچیں|تصویروں، اعداد اور شکلوں کی پہیلیاں جن کے لیے کسی خاص زبان کی ضرورت نہیں۔|24 سوالات · 20 منٹ · مفت · بغیر رجسٹریشن|ٹیسٹ شروع کریں|کون سا آپشن نمونہ مکمل کرتا ہے؟|اگلا عدد کون سا ہے؟|کون سا آپشن وہی شکل گھمائی ہوئی ہے (آئینے جیسی نہیں)؟|پیچھے|آگے|ختم کریں|آپ کا اندازاً اسکور|ممکنہ حد|درست جوابات|نمونے|اعداد|شکل گھمانا|یہ تفریح اور مشق کے لیے ایک موٹا اندازہ ہے، مستند آئی کیو ٹیسٹ نہیں۔ درست پیمائش ماہرِ نفسیات کرتا ہے۔|دوبارہ کریں|آپ کے جوابات آپ کے آلے پر رہتے ہیں اور کہیں نہیں بھیجے جاتے۔",
-he:"עברית|בדקו את ה-IQ שלכם בחינם|חידות תמונות, מספרים וצורות שאינן תלויות בשפה.|24 שאלות · 20 דקות · חינם · בלי הרשמה|התחלת המבחן|איזו אפשרות משלימה את הדפוס?|מה המספר הבא?|איזו אפשרות היא אותה צורה מסובבת (לא תמונת ראי)?|הקודם|הבא|סיום|הציון המשוער שלך|טווח סביר|תשובות נכונות|דפוסים|מספרים|סיבוב צורות|זו הערכה גסה להנאה ולתרגול, לא מבחן IQ מוסמך. מדידה מדויקת נעשית אצל פסיכולוג.|שוב|התשובות נשארות במכשיר שלך ולא נשלחות לשום מקום.",
-hi:"हिन्दी|अपना IQ मुफ़्त जाँचें|चित्र, संख्या और आकृति वाली पहेलियाँ, जिनके लिए किसी खास भाषा की ज़रूरत नहीं।|24 प्रश्न · 20 मिनट · मुफ़्त · बिना पंजीकरण|परीक्षा शुरू करें|कौन सा विकल्प पैटर्न पूरा करता है?|अगली संख्या क्या होगी?|कौन सा विकल्प वही आकृति घुमाई हुई है (दर्पण छवि नहीं)?|पीछे|आगे|समाप्त|आपका अनुमानित स्कोर|संभावित सीमा|सही उत्तर|पैटर्न|संख्याएँ|आकृति घुमाना|यह मनोरंजन और अभ्यास के लिए मोटा अनुमान है, प्रमाणित IQ परीक्षा नहीं। सटीक माप मनोवैज्ञानिक करते हैं।|फिर से दें|आपके उत्तर आपके डिवाइस पर ही रहते हैं, कहीं भेजे नहीं जाते।",
-bn:"বাংলা|বিনামূল্যে আপনার IQ যাচাই করুন|ছবি, সংখ্যা ও আকৃতির ধাঁধা, কোনো নির্দিষ্ট ভাষা লাগে না।|২৪টি প্রশ্ন · ২০ মিনিট · বিনামূল্যে · নিবন্ধন ছাড়া|পরীক্ষা শুরু করুন|কোন বিকল্পটি নকশাটি পূর্ণ করে?|পরের সংখ্যাটি কী?|কোন বিকল্পটি একই আকৃতি ঘোরানো (আয়নার প্রতিচ্ছবি নয়)?|আগের|পরের|শেষ করুন|আপনার আনুমানিক স্কোর|সম্ভাব্য পরিসর|সঠিক উত্তর|নকশা|সংখ্যা|আকৃতি ঘোরানো|এটি বিনোদন ও অনুশীলনের জন্য মোটামুটি অনুমান, স্বীকৃত IQ পরীক্ষা নয়। সঠিক পরিমাপ করেন মনোবিজ্ঞানী।|আবার দিন|আপনার উত্তর আপনার যন্ত্রেই থাকে, কোথাও পাঠানো হয় না।",
-id:"Bahasa Indonesia|Tes IQ kamu gratis|Teka-teki gambar, angka, dan bentuk tanpa bergantung pada bahasa.|24 soal · 20 menit · gratis · tanpa daftar|Mulai tes|Pilihan mana yang melengkapi pola?|Angka berapa selanjutnya?|Pilihan mana yang merupakan bentuk sama diputar (bukan dicerminkan)?|Kembali|Lanjut|Selesai|Perkiraan skormu|Kisaran yang mungkin|Jawaban benar|Pola|Angka|Rotasi bentuk|Ini perkiraan kasar untuk hiburan dan latihan, bukan tes IQ resmi. Pengukuran akurat dilakukan oleh psikolog.|Ulangi|Jawabanmu tetap di perangkatmu dan tidak dikirim ke mana pun.",
-ms:"Bahasa Melayu|Uji IQ anda secara percuma|Teka-teki gambar, nombor dan bentuk tanpa bergantung pada bahasa.|24 soalan · 20 minit · percuma · tanpa daftar|Mula ujian|Pilihan mana melengkapkan corak?|Nombor apakah seterusnya?|Pilihan mana bentuk yang sama diputar (bukan imej cermin)?|Kembali|Seterusnya|Tamat|Anggaran skor anda|Julat kemungkinan|Jawapan betul|Corak|Nombor|Putaran bentuk|Ini anggaran kasar untuk hiburan dan latihan, bukan ujian IQ bertauliah. Pengukuran tepat dibuat oleh ahli psikologi.|Cuba lagi|Jawapan anda kekal pada peranti anda dan tidak dihantar ke mana-mana.",
-tl:"Filipino|Subukan ang IQ mo nang libre|Mga palaisipang larawan, numero at hugis na hindi nakadepende sa wika.|24 tanong · 20 minuto · libre · walang rehistro|Simulan|Aling pagpipilian ang kukumpleto sa padron?|Anong numero ang susunod?|Aling pagpipilian ang parehong hugis na inikot (hindi salamin)?|Bumalik|Susunod|Tapusin|Tinatayang iskor mo|Posibleng saklaw|Tamang sagot|Mga padron|Mga numero|Pag-ikot ng hugis|Tantiya lamang ito para sa libang at ensayo, hindi sertipikadong IQ test. Ang tumpak na sukat ay mula sa sikologo.|Ulitin|Nananatili sa device mo ang mga sagot at hindi ipinapadala.",
-vi:"Tiếng Việt|Kiểm tra IQ miễn phí|Câu đố hình ảnh, con số và hình khối, không phụ thuộc ngôn ngữ.|24 câu · 20 phút · miễn phí · không cần đăng ký|Bắt đầu|Lựa chọn nào hoàn thành quy luật?|Số tiếp theo là gì?|Lựa chọn nào là cùng hình được xoay (không lật gương)?|Quay lại|Tiếp|Hoàn thành|Điểm ước tính của bạn|Khoảng có thể|Câu đúng|Quy luật|Con số|Xoay hình|Đây chỉ là ước tính để giải trí và luyện tập, không phải bài kiểm tra IQ được chứng nhận. Đo chính xác cần chuyên gia tâm lý.|Làm lại|Câu trả lời nằm trên thiết bị của bạn và không được gửi đi đâu.",
-th:"ไทย|ทดสอบไอคิวฟรี|ปริศนารูปภาพ ตัวเลข และรูปทรง ที่ไม่ขึ้นกับภาษา|24 ข้อ · 20 นาที · ฟรี · ไม่ต้องสมัคร|เริ่มทดสอบ|ตัวเลือกใดเติมแบบรูปให้สมบูรณ์|จำนวนถัดไปคืออะไร|ตัวเลือกใดคือรูปเดิมที่ถูกหมุน (ไม่ใช่ภาพสะท้อน)|ย้อนกลับ|ถัดไป|เสร็จสิ้น|คะแนนโดยประมาณของคุณ|ช่วงที่เป็นไปได้|ตอบถูก|แบบรูป|ตัวเลข|การหมุนรูป|นี่เป็นการประมาณคร่าว ๆ เพื่อความสนุกและฝึกฝน ไม่ใช่แบบทดสอบไอคิวที่ได้รับการรับรอง การวัดที่แม่นยำต้องทำโดยนักจิตวิทยา|ทำอีกครั้ง|คำตอบอยู่ในอุปกรณ์ของคุณและไม่ถูกส่งไปที่ใด",
-zh:"中文|免费测试你的智商|图形、数字和形状谜题，不受语言限制。|24 题 · 20 分钟 · 免费 · 无需注册|开始测试|哪个选项能补全规律？|下一个数字是什么？|哪个选项是同一图形旋转后的样子（非镜像）？|上一题|下一题|完成|你的估计分数|可能范围|答对题数|图形规律|数字|图形旋转|这只是用于娱乐和练习的粗略估计，并非认证的智商测试。准确测量需要专业心理学家。|再测一次|你的答案只保存在本机，不会发送到任何地方。",
-ja:"日本語|無料でIQをテスト|言語に頼らない図形・数字・形のパズルです。|24問 · 20分 · 無料 · 登録不要|テストを始める|パターンを完成させるのはどれ？|次に来る数はどれ？|同じ形を回転させたもの（鏡像ではない）はどれ？|戻る|次へ|終了|推定スコア|考えられる範囲|正解数|図形パターン|数列|図形の回転|これは娯楽と練習のためのおおよその推定であり、認定されたIQ検査ではありません。正確な測定は心理の専門家が行います。|もう一度|回答は端末内にとどまり、どこにも送信されません。",
-ko:"한국어|무료 IQ 테스트|언어에 상관없는 그림, 숫자, 도형 퍼즐입니다.|24문항 · 20분 · 무료 · 가입 불필요|테스트 시작|패턴을 완성하는 것은?|다음에 올 숫자는?|같은 도형을 회전한 것(거울상 아님)은?|이전|다음|완료|추정 점수|예상 범위|정답 수|도형 규칙|수열|도형 회전|재미와 연습을 위한 대략적인 추정이며 공인 IQ 검사가 아닙니다. 정확한 측정은 심리 전문가가 합니다.|다시 하기|답변은 기기에만 남으며 어디에도 전송되지 않습니다.",
-sw:"Kiswahili|Pima IQ yako bila malipo|Mafumbo ya picha, namba na maumbo yasiyotegemea lugha.|Maswali 24 · dakika 20 · bure · bila kujisajili|Anza jaribio|Chaguo lipi linakamilisha mpangilio?|Namba ipi inafuata?|Chaguo lipi ni umbo lile lile lililozungushwa (si taswira ya kioo)?|Nyuma|Mbele|Maliza|Alama yako ya makadirio|Kiwango kinachowezekana|Majibu sahihi|Mipangilio|Namba|Kuzungusha maumbo|Haya ni makadirio ya jumla kwa burudani na mazoezi, si kipimo rasmi cha IQ. Kipimo sahihi hufanywa na mwanasaikolojia.|Rudia|Majibu yako yanabaki kwenye kifaa chako na hayatumwi popote."
-};
-const K=["name","title","lead","facts","start","qm","qs","qr","prev","next","finish","result","range","correct","cm","cs","cr","note","again","privacy"];
-const RTL=["ar","fa","ur","he"];
-
-/* ---------- puzzle construction (seeded, so everyone gets the same test) ---------- */
-let seed=20261228;
-const rnd=n=>{seed=(seed*48271)%2147483647;return seed%n};
-const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
-const svg=(body,vb="0 0 100 100")=>`<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
-
-const SHAPES=[
- '<circle r="13"/>','<rect x="-12" y="-12" width="24" height="24"/>','<polygon points="0,-14 14,11 -14,11"/>',
- '<polygon points="0,-15 13,0 0,15 -13,0"/>','<polygon points="-7,-13 7,-13 14,0 7,13 -7,13 -14,0"/>'];
-function figure(c){
- const fill=["none","currentColor","currentColor"][c.f], op=c.f===2?.3:1;
- const xs=[[50],[33,67],[18,50,82]][c.n];
- return svg(xs.map(x=>`<g transform="translate(${x},50)" fill="${fill}" fill-opacity="${op}" stroke="currentColor" stroke-width="3">${SHAPES[c.s]}</g>`).join(""));
-}
-/* rules: k=constant, r=follows row, c=follows column, d/e=each value once per row and column */
-function matrix(rules){
- const maps={};
- for(const a of ["s","f","n"]) maps[a]=shuffle(a==="s"?[0,1,2,3,4]:[0,1,2]).slice(0,3);
- const at=(r,c)=>{const o={};for(const a of ["s","f","n"]){const i={k:0,r,c,d:(r+c)%3,e:(r+2*c)%3}[rules[a]];o[a]=maps[a][i]}return o};
- const cells=[];for(let i=0;i<8;i++)cells.push(figure(at(i/3|0,i%3)));
- const ans=at(2,2), seen=new Map([[JSON.stringify(ans),ans]]);
- while(seen.size<6){const d={...ans};for(let t=0,m=1+rnd(2);t<m;t++){const a="sfn"[rnd(3)];d[a]=a==="s"?maps.s[rnd(3)]:rnd(3)}seen.set(JSON.stringify(d),d)}
- return withOptions("m",cells,[...seen.values()].map(figure));
-}
-const SEG=["M15 15H85","M85 15V85","M15 85H85","M15 15V85","M15 50H85","M50 15V85","M15 15L85 85","M85 15L15 85"];
-const lines=m=>svg(SEG.map((d,i)=>m>>i&1?`<path d="${d}" stroke="currentColor" stroke-width="6" stroke-linecap="round" fill="none"/>`:"").join(""));
-const bits=n=>n.toString(2).replace(/0/g,"").length;
-function lineMatrix(op){
- const f={or:(a,b)=>a|b,xor:(a,b)=>a^b,and:(a,b)=>a&b}[op], rows=[];
- while(rows.length<3){const a=1+rnd(255),b=1+rnd(255),c=f(a,b);
-  if(a!==b&&bits(a)>=2&&bits(a)<=5&&bits(b)>=2&&bits(b)<=5&&bits(c)>=2&&bits(a&b)>=1&&c!==a&&c!==b)rows.push([a,b,c])}
- const ans=rows[2][2], set=new Set([ans]);
- for(const x of [rows[2][0]|rows[2][1],rows[2][0]^rows[2][1],rows[2][0]&rows[2][1]]) if(x)set.add(x);
- while(set.size<6){const x=ans^(1<<rnd(8));if(x)set.add(x)}
- return withOptions("m",rows.flat().slice(0,8).map(lines),[...set].slice(0,6).map(lines));
-}
-/* first option passed in is always the correct one */
-function withOptions(type,data,opts){
- const order=shuffle(opts.map((_,i)=>i));
- return {type,data,opts:order.map(i=>opts[i]),a:order.indexOf(0)};
-}
-function series(nums,ans,traps){
- const set=new Set([ans,...traps]);
- while(set.size<6){const x=ans+rnd(11)-5;if(x>0)set.add(x)}
- return withOptions("s",nums,[...set].map(String));
-}
-const norm=p=>{const x=Math.min(...p.map(c=>c[0])),y=Math.min(...p.map(c=>c[1]));return p.map(c=>[c[0]-x,c[1]-y]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])};
-const turn=(p,t)=>{for(let i=0;i<t;i++)p=p.map(([x,y])=>[-y,x]);return norm(p)};
-const key=p=>JSON.stringify(norm(p));
-const poly=p=>{p=norm(p);const w=Math.max(...p.map(c=>c[0]))+1,h=Math.max(...p.map(c=>c[1]))+1,m=Math.max(w,h,4);
- return svg(p.map(([x,y])=>`<rect x="${x+(m-w)/2}" y="${y+(m-h)/2}" width="1" height="1" fill="currentColor" stroke="var(--card)" stroke-width=".08"/>`).join(""),`0 0 ${m} ${m}`)};
-function rotation(shape){
- const own=new Set([0,1,2,3].map(t=>key(turn(shape,t))));
- const mirror=shape.map(([x,y])=>[-x,y]);
- const picks=[turn(shape,1+rnd(3))], used=new Set(own);
- const add=p=>{if(!used.has(key(p))){used.add(key(p));picks.push(norm(p))}};
- shuffle([0,1,2,3]).slice(0,3).forEach(t=>add(turn(mirror,t)));
- while(picks.length<6){ /* near-miss: move one square, keeping the shape connected */
-  const i=rnd(shape.length), rest=shape.filter((_,j)=>j!==i), [bx,by]=rest[rnd(rest.length)], [dx,dy]=[[1,0],[-1,0],[0,1],[0,-1]][rnd(4)], n=[bx+dx,by+dy];
-  if(rest.some(c=>c[0]===n[0]&&c[1]===n[1]))continue;
-  const p=[...rest,n], done=[p[0]];
-  for(let k=0;k<done.length;k++)for(const c of p)if(!done.includes(c)&&Math.abs(c[0]-done[k][0])+Math.abs(c[1]-done[k][1])===1)done.push(c);
-  if(done.length===p.length)add(turn(p,rnd(4)));
- }
- return withOptions("r",poly(shape),picks.map(poly));
-}
-
-const Q=[
- matrix({s:"r",f:"k",n:"c"}),
- series([2,4,6,8],10,[9,12]),
- rotation([[0,0],[0,1],[0,2],[1,2]]),
- matrix({s:"c",f:"r",n:"k"}),
- series([3,6,12,24],48,[36,30]),
- matrix({s:"d",f:"k",n:"c"}),
- rotation([[1,0],[2,0],[0,1],[1,1],[1,2]]),
- series([1,4,9,16,25],36,[34,35]),
- matrix({s:"r",f:"d",n:"c"}),
- lineMatrix("or"),
- series([2,3,5,8,13],21,[18,20]),
- rotation([[0,0],[0,1],[0,2],[1,2],[1,3]]),
- matrix({s:"d",f:"e",n:"r"}),
- series([5,10,9,18,17,34],33,[35,68]),
- matrix({s:"e",f:"d",n:"d"}),
- rotation([[0,0],[1,0],[0,1],[0,2],[0,3],[1,2]]),
- lineMatrix("xor"),
- series([1,2,6,24,120],720,[600,240]),
- matrix({s:"d",f:"d",n:"e"}),
- rotation([[0,0],[1,0],[1,1],[1,2],[2,2],[2,3]]),
- series([3,4,7,11,18,29],47,[40,58]),
- lineMatrix("and"),
- rotation([[0,0],[1,0],[2,0],[2,1],[3,1],[1,-1],[0,1]]),
- series([2,5,11,23,47],95,[94,96])
-];
-
-/* ---------- app ---------- */
-const MINUTES=20;
-const app=document.getElementById("app"), sel=document.getElementById("lang");
-const fresh=()=>({screen:"home",i:0,ans:Array(Q.length).fill(null),end:0});
-let S=fresh(), lang="en", T={};
-
-function setLang(code){
- lang=L[code]?code:"en";
- T=Object.fromEntries(L[lang].split("|").map((v,i)=>[K[i],v]));
- document.documentElement.lang=lang;
- document.documentElement.dir=RTL.includes(lang)?"rtl":"ltr";
- document.title=T.title; sel.value=lang; render();
-}
-const clock=()=>{const s=Math.max(0,Math.ceil((S.end-Date.now())/1000));return `${String(s/60|0).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`};
-
-function render(){
- if(S.screen==="home"){
-  app.innerHTML=`<h1>${T.title}</h1><p>${T.lead}</p>
-  <div class="card">${demo}</div>
-  <p class="muted">${T.facts}</p><button class="primary" data-act="start">${T.start}</button>
-  <p class="muted" style="margin-top:24px">${T.note}<br>${T.privacy}</p>`;
- } else if(S.screen==="test"){
-  const q=Q[S.i];
-  const puzzle = q.type==="m" ? `<div class="grid">${q.data.map(c=>`<div class="cell">${c}</div>`).join("")}<div class="cell">?</div></div>`
-   : q.type==="s" ? `<div class="series">${q.data.map(n=>`<b>${n}</b>`).join("")}<b>?</b></div>`
-   : `<div class="target" style="color:var(--accent)">${q.data}</div>`;
-  const last=S.i===Q.length-1;
-  app.innerHTML=`<div class="top"><span dir="ltr">${S.i+1} / ${Q.length}</span><span id="clock" dir="ltr">${clock()}</span></div>
-  <div class="bar"><i style="width:${(S.i+1)/Q.length*100}%"></i></div>
-  <p style="margin-top:16px;font-weight:500">${{m:T.qm,s:T.qs,r:T.qr}[q.type]}</p>
-  <div class="card">${puzzle}</div>
-  <div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-pick="${i}" aria-pressed="${S.ans[S.i]===i}" aria-label="${i+1}">${o}</button>`).join("")}</div>
-  <div class="nav"><button class="plain" data-act="prev" ${S.i?"":"disabled"}>${T.prev}</button>
-  <button class="primary" data-act="${last?"finish":"next"}">${last?T.finish:T.next}</button></div>`;
- } else {
-  const right=t=>Q.filter((q,i)=>(!t||q.type===t)&&S.ans[i]===q.a).length;
-  const total=t=>Q.filter(q=>!t||q.type===t).length;
-  /* assumed linear scale, not normed on a population */
-  const raw=right(), iq=Math.round(Math.min(135,Math.max(70,100+(raw-13)*3.2)));
-  app.innerHTML=`<div class="card center"><div>${T.result}</div><div class="score">${iq}</div>
-  <div class="muted">${T.range}: <span dir="ltr">${Math.max(70,iq-8)}–${iq+8}</span></div></div>
-  <div class="card"><div class="row"><div><b>${T.correct}</b><b dir="ltr">${raw} / ${Q.length}</b></div></div>
-  ${[["m",T.cm],["s",T.cs],["r",T.cr]].map(([t,n])=>`<div class="row"><div><span>${n}</span><span dir="ltr">${right(t)} / ${total(t)}</span></div><div class="bar"><i style="width:${right(t)/total(t)*100}%"></i></div></div>`).join("")}</div>
-  <p class="muted">${T.note}</p><button class="primary" data-act="again">${T.again}</button>`;
- }
-}
-const demo=`<div class="grid" style="max-width:210px;color:var(--accent)">${[0,1,2,3,4,5,6,7].map(i=>`<div class="cell">${figure({s:[0,1,2][(i/3|0)],f:0,n:i%3})}</div>`).join("")}<div class="cell">?</div></div>`;
-
-app.addEventListener("click",e=>{
- const b=e.target.closest("button"); if(!b)return;
- if(b.dataset.pick!==undefined){S.ans[S.i]=+b.dataset.pick;
-  app.querySelectorAll(".opt").forEach(o=>o.setAttribute("aria-pressed",o===b));return}
- const a=b.dataset.act;
- if(a==="start"){S=fresh();S.screen="test";S.end=Date.now()+MINUTES*60000}
- if(a==="next")S.i++;
- if(a==="prev")S.i--;
- if(a==="finish")S.screen="result";
- if(a==="again")S=fresh();
- render(); scrollTo(0,0);
-});
-setInterval(()=>{
- if(S.screen!=="test")return;
- if(Date.now()>=S.end){S.screen="result";render();return}
- const c=document.getElementById("clock"); if(c)c.textContent=clock();
-},500);
-
-for(const code in L) sel.add(new Option(L[code].split("|")[0],code));
-sel.addEventListener("change",()=>{try{localStorage.setItem("iq-lang",sel.value)}catch{}setLang(sel.value)});
-
-function boot(data){
- if(data&&data.S)S=data.S;
- let saved; try{saved=localStorage.getItem("iq-lang")}catch{}
- const guess=(navigator.languages||[navigator.language||"en"]).map(l=>l.toLowerCase().split("-")[0]).map(l=>({fil:"tl",iw:"he",in:"id"})[l]||l).find(l=>L[l]);
- setLang(saved||guess||"en");
-}
-window.claude?.hot?.snapshot(()=>({S}));
-window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
-</script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
